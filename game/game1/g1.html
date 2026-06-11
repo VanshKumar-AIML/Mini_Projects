@@ -1,0 +1,22 @@
+<!Doctype html>
+<html lang="en">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<head>
+  <meta charset="UTF-8">
+  <title>Block Grid Puzzle</title>
+  <link rel="stylesheet" href="g2.css">
+</head>
+<body>
+  <h1>🧱 Block Grid Puzzle</h1>
+  <div id="scoreboard">
+    <span>Score: <strong id="score">0</strong></span>
+  </div>
+  <div id="grid"></div>
+  <h2>Available Blocks</h2>
+  <div id="blocks"></div>
+  <div id="gameOver" style="display:none; font-size: 2em; color: red; margin-top: 20px;">Game Over</div>
+  <audio id="clearSound" src="https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg"></audio>
+  <input type="submit" value="reset" id="re" onclick="reset()">
+  <script src="g3.js"></script>
+</body>
+</html>

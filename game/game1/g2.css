@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+#scoreboard {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(8, 50px);
+  grid-template-rows: repeat(8, 50px);
+  gap: 4px;
+  margin: 20px auto;
+  width: max-content;
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  background-color: #86832c;
+  border: 1px solid #7ec13b;
+  transition: background-color 0.3s ease;
+}
+.cell:hover{
+  background-color: #7c2492;
+}
+
+.cell.filled {
+  background-color: #3498db;
+}
+
+.cell.clear-animate {
+  animation: flashClear 0.5s ease;
+}
+
+@keyframes flashClear {
+  0% { background-color: #e74c3c; }
+  100% { background-color: #eee; }
+}
+
+#blocks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.block {
+  display: grid;
+  grid-template-columns: repeat(4, 20px);
+  grid-template-rows: repeat(4, 20px);
+  gap: 2px;
+  cursor: grab;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.block-cell {
+  width: 20px;
+  height: 20px;
+  background-color: #2ecc71;
+}
+#re{
+  background-color: #2d9b59;
+  height: 50px;
+  width: 50px;
+}
+#re:hover{
+  background-color: #6ad2d9;
+}
+#re:active{
+  background-color: #ba1616;
+}
+h1{
+  background-color: #c66459;
+  height: 100px;
+}
+h2{
+  height: 100px;
+}
